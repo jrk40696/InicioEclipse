@@ -8,6 +8,6 @@ public class Ayuda1 {
 		int numero1= 20;
 				
 				System.out.println(numero+numero1);
-
+				System.out.println("Hola que tal.");
 	}
 }
